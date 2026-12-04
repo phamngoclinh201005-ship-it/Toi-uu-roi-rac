@@ -1,0 +1,20 @@
+id,name,visit_min,score
+v1,Bảo tàng Dân tộc học Việt Nam,90,10
+v2,Bảo tàng Địa chất Việt Nam,45,5
+v3,Bảo tàng Hồ Chí Minh,90,9
+v4,Bảo tàng Lịch sử quân sự Việt Nam,90,9
+v5,Bảo tàng Lịch sử quốc gia,75,8
+v6,Bảo tàng Mỹ thuật Việt Nam,75,7
+v7,Bảo tàng Thiên nhiên Việt Nam,60,6
+v8,Bảo tàng Binh chủng Thông tin,45,4
+v9,Bảo tàng Công an nhân dân,60,5
+v10,Bảo tàng Pháo binh,45,4
+v11,Bảo tàng Phòng không - Không quân,75,7
+v12,Bảo tàng Phụ nữ Việt Nam,75,8
+v13,Bảo tàng Biên Phòng,45,3
+v14,Bảo tàng Công binh,45,4
+v15,Bảo tàng Binh chủng Hóa học,40,3
+v16,Bảo tàng Chiến Thắng B-52,60,8
+v17,Bảo tàng Hậu cần,45,4
+v18,Bảo tàng Tăng thiết giáp,45,4
+v19,Bảo tàng Hà Nội,90,9
